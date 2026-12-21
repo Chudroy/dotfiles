@@ -1,0 +1,147 @@
+/* Emerald Editorial — VS Code Built-in Markdown Preview Theme (Default Dark Modern) */
+
+body.vscode-dark,
+body.vscode-high-contrast {
+  background-color: #1f1f1f;
+  color: #d8dee9;
+  line-height: 1.72;
+}
+
+body.vscode-dark h1,
+body.vscode-high-contrast h1 {
+  color: #34d399;
+  border-bottom: 1px solid #33373b;
+  padding-bottom: 0.35em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+body.vscode-dark h2,
+body.vscode-high-contrast h2 {
+  color: #60a5fa;
+  border-bottom: 1px solid #2a2d30;
+  padding-bottom: 0.25em;
+  margin-top: 1.6em;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+body.vscode-dark h3,
+body.vscode-high-contrast h3 {
+  color: #fbbf24;
+  margin-top: 1.35em;
+  font-weight: 650;
+}
+
+body.vscode-dark h4,
+body.vscode-high-contrast h4 {
+  color: #a7f3d0;
+  font-weight: 600;
+}
+
+body.vscode-dark strong,
+body.vscode-high-contrast strong {
+  color: #f8fafc;
+}
+
+body.vscode-dark em,
+body.vscode-high-contrast em {
+  color: #a7f3d0;
+}
+
+body.vscode-dark a,
+body.vscode-high-contrast a {
+  color: #38bdf8;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.38);
+}
+
+body.vscode-dark a:hover,
+body.vscode-high-contrast a:hover {
+  color: #7dd3fc;
+  border-bottom-color: #7dd3fc;
+}
+
+body.vscode-dark :not(pre) > code,
+body.vscode-high-contrast :not(pre) > code {
+  font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", ui-monospace, monospace;
+  background-color: #262a2e;
+  color: #fbbf24;
+  border: 1px solid #383e44;
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-size: 0.9em;
+}
+
+body.vscode-dark pre,
+body.vscode-high-contrast pre {
+  background-color: #17191c !important;
+  border: 1px solid #33373b;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+body.vscode-dark pre code,
+body.vscode-high-contrast pre code {
+  font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", ui-monospace, monospace;
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+body.vscode-dark blockquote,
+body.vscode-high-contrast blockquote {
+  background-color: rgba(52, 211, 153, 0.1);
+  border-left: 4px solid #10b981;
+  color: #cbd5e1;
+  padding: 10px 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+body.vscode-dark table,
+body.vscode-high-contrast table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid #33373b;
+  margin: 16px 0;
+}
+
+body.vscode-dark table > thead > tr > th,
+body.vscode-high-contrast table > thead > tr > th {
+  background-color: rgba(52, 211, 153, 0.13);
+  color: #6ee7b7;
+  border-color: #33373b;
+  border-bottom: 1px solid #33373b;
+  padding: 9px 12px;
+  text-align: left;
+  font-weight: 650;
+}
+
+body.vscode-dark table > tbody > tr > td,
+body.vscode-high-contrast table > tbody > tr > td {
+  border-color: #2a2d30;
+  padding: 8px 12px;
+}
+
+body.vscode-dark table > tbody > tr:nth-child(even),
+body.vscode-high-contrast table > tbody > tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.025);
+}
+
+body.vscode-dark li::marker,
+body.vscode-high-contrast li::marker {
+  color: #34d399;
+}
+
+body.vscode-dark input[type="checkbox"],
+body.vscode-high-contrast input[type="checkbox"] {
+  accent-color: #10b981;
+}
+
+body.vscode-dark hr,
+body.vscode-high-contrast hr {
+  border: 0;
+  height: 1px;
+  background-color: #33373b;
+  margin: 24px 0;
+}
