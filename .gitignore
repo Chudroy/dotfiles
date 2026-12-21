@@ -1,0 +1,9 @@
+# Never commit secrets, tokens, or certificates
+**/github_tokens.toml
+**/hosts.yml
+**/certs/
+*.pem
+*.key
+.env
+.env.*
+.DS_Store

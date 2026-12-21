@@ -1,0 +1,14 @@
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+minimum_release_age = "7d"
+minimum_release_age_excludes = ["npm:@openai/codex"]
+
+[settings.node]
+corepack = false
+
+[tools]
+markdownlint-cli2 = "latest"
+node = "lts"
+"npm:@github/copilot" = "latest"
+"npm:@openai/codex" = "latest"
+pnpm = "11"
