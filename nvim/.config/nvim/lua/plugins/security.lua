@@ -26,4 +26,18 @@ return {
       end
     end,
   },
+  -- Harden markdown-preview.nvim: never auto-start, bind localhost-only,
+  -- and disable raw HTML/script execution in markdown-it.
+  {
+    "iamcco/markdown-preview.nvim",
+    init = function()
+      vim.g.mkdp_auto_start = 0
+      vim.g.mkdp_open_to_the_world = 0
+      vim.g.mkdp_open_ip = "127.0.0.1"
+      vim.g.mkdp_preview_options = {
+        mkit = { html = false },
+        content_editable = false,
+      }
+    end,
+  },
 }

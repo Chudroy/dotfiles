@@ -1,0 +1,12 @@
+// Global markdownlint-cli2 defaults (tracked in ~/dotfiles)
+{
+  "config": {
+    "default": true,
+    // Don't enforce 80-char line wrapping (breaks tables, URLs, and prose diffs)
+    "MD013": false,
+    // Allow repeated subheadings (e.g. "### Tasks") under different parent sections
+    "MD024": { "siblings_only": true },
+    // Don't require every snippet/note file to start with a top-level H1
+    "MD041": false
+  }
+}
