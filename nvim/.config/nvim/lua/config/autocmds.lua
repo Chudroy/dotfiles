@@ -26,3 +26,23 @@ vim.api.nvim_create_autocmd({ "BufReadPre", "BufNewFile" }, {
     vim.opt_local.undofile = false
   end,
 })
+
+-- Theme-adaptive git status colors for folders & filenames in Snacks Explorer
+local function set_git_explorer_highlights()
+  local hl = vim.api.nvim_set_hl
+  hl(0, "SnacksPickerGitStatusUntracked", { link = "Added" })
+  hl(0, "SnacksPickerGitStatusAdded", { link = "Added" })
+  hl(0, "SnacksPickerGitStatusStaged", { link = "DiagnosticOk" })
+  hl(0, "SnacksPickerGitStatusModified", { link = "DiagnosticWarn" })
+  hl(0, "SnacksPickerGitStatusRenamed", { link = "DiagnosticInfo" })
+  hl(0, "SnacksPickerGitStatusCopied", { link = "DiagnosticInfo" })
+  hl(0, "SnacksPickerGitStatusDeleted", { link = "Removed" })
+  hl(0, "SnacksPickerGitStatusUnmerged", { link = "DiagnosticError" })
+  hl(0, "SnacksPickerGitStatusIgnored", { link = "NonText" })
+end
+
+set_git_explorer_highlights()
+vim.api.nvim_create_autocmd("ColorScheme", {
+  group = vim.api.nvim_create_augroup("git_explorer_highlights", { clear = true }),
+  callback = set_git_explorer_highlights,
+})
