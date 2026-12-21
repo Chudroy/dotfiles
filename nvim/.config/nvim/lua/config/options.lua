@@ -11,3 +11,8 @@ vim.opt.scrolloff = 8
 -- Spellchecking: American English, British English, and Spanish (Spain)
 vim.opt.spell = true
 vim.opt.spelllang = { "en_us", "en_gb", "es_es" }
+
+-- Security: prevent untrusted files or repos from running modelines or local .nvim.lua
+vim.opt.modeline = false
+vim.opt.modelines = 0
+vim.opt.exrc = false
